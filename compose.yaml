@@ -2,4 +2,6 @@ services:
   server:
     build: .
     ports:
-      - "8991:8991"
+      - "8992:8992"
+    environment:
+      PORT: "8992"
